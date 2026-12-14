@@ -1,0 +1,26 @@
+# Gradle / Loom
+.gradle/
+build/
+out/
+run/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.fleet/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crashes and dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Kept out of the repo on purpose: the Modrinth page source is pasted by hand
+modrinth-description.md

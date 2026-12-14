@@ -1,0 +1,9 @@
+# Keep line endings sane across Windows and Unix checkouts.
+* text=auto
+
+gradlew text eol=lf
+*.bat text eol=crlf
+
+*.jar binary
+*.png binary
+*.gif binary

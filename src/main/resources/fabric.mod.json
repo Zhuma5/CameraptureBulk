@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "camerapturebulk",
+  "version": "${version}",
+  "name": "Camerapture Bulk Import",
+  "description": "Queue a folder of images and import them into Camerapture in calm batches. Photos are still taken one at a time with one sheet of paper each, but you no longer have to reopen the upload screen and wait for the camera cooldown between every single picture.",
+  "authors": [
+    "Zhuma"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/camerapture-bulk",
+    "sources": "https://github.com/Zhuma/camerapture-bulk",
+    "issues": "https://github.com/Zhuma/camerapture-bulk/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/camerapturebulk/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.zhuma.camerapturebulk.CameraptureBulk"
+    ],
+    "modmenu": [
+      "dev.zhuma.camerapturebulk.compat.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "camerapture": ">=1.10.0"
+  },
+  "recommends": {
+    "modmenu": ">=17.0.0"
+  }
+}
