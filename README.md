@@ -105,7 +105,7 @@ Actions workflow does that for you and uploads the jar as a build artifact.
 
 ## Credits
 
-Camerapture is by [chrrrs](https://modrinth.com/user/chrrrs). This is a companion mod, not a fork:
+Camerapture is by [chrrs](https://modrinth.com/user/chrrs). This is a companion mod, not a fork:
 it calls Camerapture's public upload entry point and doesn't patch anything on either side.
 
 Licensed under MIT, see [LICENSE](LICENSE).
